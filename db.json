@@ -1,0 +1,178 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ahmed Ali",
+      "email": "ahmed@shopzone.com",
+      "password": "12345678",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "name": "Sara Hassan",
+      "email": "sara@shopzone.com",
+      "password": "abcdefgh",
+      "role": "admin"
+    },
+    {
+      "name": "Hazem Eltahan",
+      "email": "hazem@gmail.com",
+      "password": "Hazem123",
+      "role": "user",
+      "id": 3
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 1200,
+      "category": "Electronics",
+      "stock": 10,
+      "rating": 4.5,
+      "image": "assets/images/1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Bluetooth Speaker",
+      "price": 850,
+      "category": "Electronics",
+      "stock": 5,
+      "rating": 4.2,
+      "image": "assets/images/2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Running Shoes",
+      "price": 650,
+      "category": "Sports",
+      "stock": 20,
+      "rating": 4.7,
+      "image": "assets/images/3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Yoga Mat",
+      "price": 300,
+      "category": "Sports",
+      "stock": 15,
+      "rating": 4.3,
+      "image": "assets/images/4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Men's T-Shirt",
+      "price": 250,
+      "category": "Fashion",
+      "stock": 30,
+      "rating": 3.9,
+      "image": "assets/images/5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Coffee Table",
+      "price": 2500,
+      "category": "Home",
+      "stock": 3,
+      "rating": 4.6,
+      "image": "assets/images/6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Smartphone Stand",
+      "price": 180,
+      "category": "Electronics",
+      "stock": 0,
+      "rating": 4,
+      "image": "assets/images/7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Winter Jacket",
+      "price": 950,
+      "category": "Fashion",
+      "stock": 8,
+      "rating": 4.4,
+      "image": "assets/images/8.jpg"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "userId": 3,
+      "total": 2700,
+      "status": "cancelled",
+      "date": "20 Apr 2026",
+      "paymentMethod": "cash",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Wireless Headphones",
+          "quantity": 1,
+          "price": 1200
+        },
+        {
+          "productId": 2,
+          "name": "Bluetooth Speaker",
+          "quantity": 1,
+          "price": 850
+        },
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 650
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": 3,
+      "total": 650,
+      "status": "cancelled",
+      "date": "20 Apr 2026",
+      "paymentMethod": "cash",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 650
+        }
+      ],
+      "id": 2
+    },
+    {
+      "userId": 3,
+      "total": 650,
+      "status": "cancelled",
+      "date": "20 Apr 2026",
+      "paymentMethod": "cash",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 650
+        }
+      ],
+      "id": 3
+    },
+    {
+      "userId": 3,
+      "total": 5200,
+      "status": "cancelled",
+      "date": "21 Apr 2026",
+      "paymentMethod": "cash",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 8,
+          "price": 650
+        }
+      ],
+      "id": 4
+    }
+  ]
+}
