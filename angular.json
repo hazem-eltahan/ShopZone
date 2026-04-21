@@ -48,6 +48,9 @@
             "development": { "buildTarget": "shopzone:build:development" }
           },
           "defaultConfiguration": "development"
+        },
+        "deploy": {
+          "builder": "angular-cli-ghpages:deploy"
         }
       }
     }
